@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <header>
+    <h1 class="main-heading">Course Registration</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#registration">Registration</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="courses" class="courses-section">
+    <h2>Available Courses</h2>
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript, and modern DOM manipulation techniques.</p>
+        <span class="badge">Credits: 4</span>
+      </div>
+
+      <div class="course-card">
+        <h3>Data Structures</h3>
+        <p>Master arrays, linked lists, trees, graphs, and algorithm optimization.</p>
+        <span class="badge">Credits: 4</span>
+      </div>
+
+      <div class="course-card">
+        <h3>Database Systems</h3>
+        <p>Design relational databases using SQL, normalization, and indexing.</p>
+        <span class="badge">Credits: 3</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="registration" class="form-section">
+    <h2>Student Registration Form</h2>
+    <form id="regForm">
+
+      <div class="form-group">
+        <label for="studentName">Student Name *</label>
+        <input type="text" id="studentName" name="studentName" placeholder="Enter your full name" required>
+      </div>
+
+      
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="student@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="branch">Branch</label>
+        <select id="branch" name="branch">
+          <option value="Computer Science">Computer Science (CSE)</option>
+          <option value="Information Technology">Information Technology (IT)</option>
+          <option value="Electronics">Electronics (ECE)</option>
+          <option value="Mechanical">Mechanical (ME)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Semester</label>
+        <div class="inline-options">
+          <label><input type="radio" name="semester" value="3rd Semester" checked> 3rd</label>
+          <label><input type="radio" name="semester" value="5th Semester"> 5th</label>
+          <label><input type="radio" name="semester" value="7th Semester"> 7th</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Select Subjects</label>
+        <div class="inline-options">
+          <label><input type="checkbox" name="subjects" value="Web Development"> Web Development</label>
+          <label><input type="checkbox" name="subjects" value="Data Structures"> Data Structures</label>
+          <label><input type="checkbox" name="subjects" value="Database Systems"> Database Systems</label>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Registration</button>
+    </form>
+
+    
+</body>
+</html>
